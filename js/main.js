@@ -219,7 +219,7 @@ function escapeHtml(str) {
 // --- 5. COUNTDOWN TIMER ---
 const countdownEl = document.getElementById("countdown");
 if (countdownEl) {
-  const weddingDate = new Date("2027-02-27T11:00:00+07:00");
+  const weddingDate = new Date("2027-02-20T11:00:00+07:00");
   const today = new Date();
   const daysLeft = Math.max(0, Math.ceil((weddingDate - today) / (1000 * 60 * 60 * 24)));
   countdownEl.textContent = `${daysLeft} DAYS`;
