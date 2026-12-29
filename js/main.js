@@ -1,5 +1,5 @@
 // --- GOOGLE APPS SCRIPT RSVP PORTAL ---
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwhbGbWp8OZTVeWtRw5g2LRmIEGkF9CuK4CAfG2Syv1YeTe1_h7F8qKrfG8r61EhnlB/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxvRWZuaUGE9oz7BITkFldKecThZiLEQTo1pu-91s2evLS3XvHjL_wotlfyccWHZ2j34g/exec";
 
 // Global variables for tracking RSVP states (evening / night event only)
 let guestId = null;
