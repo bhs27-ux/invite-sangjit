@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Invitation</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- Optional personalized overlay/header hooks used by main.js -->
+    <p id="invitation-overlay-greeting" class="sr-only"></p>
+    <section id="rsvp-header" class="card" style="display: none;">
+      <h2 id="rsvp-greeting">Dear Guest,</h2>
+      <p id="rsvp-subtext"></p>
+    </section>
+
+    <!-- 1. Four Static JPEG Files -->
+    <section class="gallery">
+      <img src="images/photo-1.jpg" alt="Invitation Page 1">
+      <img src="images/photo-2.jpg" alt="Invitation Page 2">
+      <img src="images/photo-3.jpg" alt="Invitation Page 3">
+      <img src="images/photo-4.jpg" alt="Invitation Page 4">
+    </section>
+
+    <!-- 2. RSVP (Night / Evening Event Only) -->
+    <section id="reception-card" class="card" style="display: none;">
+      <h3>Evening Reception RSVP</h3>
+      <p id="reception-status" class="status-text"></p>
+      <div class="btn-group">
+        <button class="btn" onclick="submitEventRSVP('evening', 'Yes')">Attending</button>
+        <button class="btn btn-outline" onclick="submitEventRSVP('evening', 'No')">Not Attending</button>
+      </div>
+      <p id="rsvp-global-status" class="status-text"></p>
+    </section>
+
+    <!-- 3. Greetings Logic (Input + Public Wall) -->
+    <section id="greeting-input-card" class="card" style="display: none;">
+      <h3>Send Your Wishes</h3>
+      <textarea id="guest-greeting-text" rows="4" placeholder="Write your wishes here..."></textarea>
+      <button class="btn" onclick="submitGreeting()">Send Wish</button>
+      <p id="greeting-status" class="status-text"></p>
+    </section>
+
+    <section class="greetings-section">
+      <h3>Wishes &amp; Greetings</h3>
+      <div id="greetings-wall">
+        <p class="loading-text">Loading wishes...</p>
+      </div>
+    </section>
+
+    <!-- 4. Countdown -->
+    <section class="card countdown-section">
+      <h3>Countdown</h3>
+      <p id="countdown" class="countdown-text">-- DAYS</p>
+    </section>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
